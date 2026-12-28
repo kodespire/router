@@ -1,5 +1,17 @@
 # @tanstack/start-plugin-core
 
+## 1.173.4
+
+### Patch Changes
+
+- [#9422](https://github.com/TanStack/router/pull/9422) [`0fdacb5`](https://github.com/TanStack/router/commit/0fdacb55fd4096a38e37b5b753675afa59c3ac46) - Prerendering with Vite no longer fails with `ECONNREFUSED` in Docker containers without IPv6 or on busy machines. The preview server usually listens on `::1`, while requests to `localhost` could go to `127.0.0.1`. They now go to `[::1]` directly, which is also the host your app sees while prerendering.
+
+- Updated dependencies [[`778eaf0`](https://github.com/TanStack/router/commit/778eaf0d0d1e4021cb1e270679f150ec0144ca39)]:
+  - @tanstack/router-core@1.173.2
+  - @tanstack/router-generator@1.169.4
+  - @tanstack/router-plugin@1.170.4
+  - @tanstack/start-server-core@1.170.2
+
 ## 1.173.3
 
 ### Patch Changes

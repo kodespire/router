@@ -1,5 +1,14 @@
 # @tanstack/solid-router
 
+## 1.171.2
+
+### Patch Changes
+
+- [#9456](https://github.com/TanStack/router/pull/9456) [`757fd71`](https://github.com/TanStack/router/commit/757fd717dc77e467e8cf173d14bff634df88816b) - Update `Await` when its promise changes, for example after `router.invalidate()`. Before, it kept showing the old result.
+
+- Updated dependencies [[`778eaf0`](https://github.com/TanStack/router/commit/778eaf0d0d1e4021cb1e270679f150ec0144ca39)]:
+  - @tanstack/router-core@1.173.2
+
 ## 1.171.1
 
 ### Patch Changes

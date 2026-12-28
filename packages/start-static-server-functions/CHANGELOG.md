@@ -1,5 +1,14 @@
 # @tanstack/start-static-server-functions
 
+## 1.167.48
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @tanstack/start-client-core@1.170.43
+  - @tanstack/react-start@1.170.4
+  - @tanstack/solid-start@1.170.4
+
 ## 1.167.47
 
 ### Patch Changes

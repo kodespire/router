@@ -1,5 +1,12 @@
 # @tanstack/react-router
 
+## 1.172.2
+
+### Patch Changes
+
+- Updated dependencies [[`778eaf0`](https://github.com/TanStack/router/commit/778eaf0d0d1e4021cb1e270679f150ec0144ca39)]:
+  - @tanstack/router-core@1.173.2
+
 ## 1.172.1
 
 ### Patch Changes

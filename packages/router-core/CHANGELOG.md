@@ -1,5 +1,11 @@
 # @tanstack/router-core
 
+## 1.173.2
+
+### Patch Changes
+
+- [#9427](https://github.com/TanStack/router/pull/9427) [`778eaf0`](https://github.com/TanStack/router/commit/778eaf0d0d1e4021cb1e270679f150ec0144ca39) - The Express server in the SSR skill answers redirects, which have no body, and keeps more than one cookie.
+
 ## 1.173.1
 
 ### Patch Changes
