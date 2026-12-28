@@ -5,6 +5,8 @@ title: useOutlet hook
 
 The `useOutlet` hook returns the page that [`<Outlet>`](./outletComponent.md) would render. Unlike `<Outlet>`, the page can stay rendered after the router has left it, for example to keep it mounted or to animate it out.
 
+> **Experimental:** `useOutlet` is experimental and subject to change.
+
 See the [Outlets guide](../../guide/outlets.md#the-useoutlet-hook) for how to use it.
 
 ## useOutlet returns

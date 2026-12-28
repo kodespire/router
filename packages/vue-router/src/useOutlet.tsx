@@ -48,6 +48,8 @@ const OutletPage = Vue.defineComponent({
  * In a template, do not put a `v-if` on the same `<component>`. It would give
  * all pages one key. Without a page, `<component :is>` renders nothing.
  *
+ * @experimental
+ *
  * @example
  * <KeepAlive><component :is="outlet" /></KeepAlive>
  *

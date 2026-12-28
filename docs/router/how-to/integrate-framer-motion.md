@@ -109,6 +109,8 @@ export function AnimatedRoute({
 
 ### Step 2: Create an Animated Outlet
 
+> **Experimental:** `useOutlet` is experimental and subject to change.
+
 `<AnimatePresence>` keeps a page on screen until its `exit` animation ends. An `<Outlet />` cannot do that: it always renders the current page, so the page before would be gone at once. [`useOutlet`](../api/router/useOutletHook.md) returns the page as an element with a `key`, which still renders the same page while it animates out:
 
 ```tsx

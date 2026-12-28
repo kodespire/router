@@ -47,7 +47,7 @@ title: Router API
   - [`useMatchRoute`](./router/useMatchRouteHook.md)
   - [`useMatches`](./router/useMatchesHook.md)
   - [`useNavigate`](./router/useNavigateHook.md)
-  - [`useOutlet`](./router/useOutletHook.md)
+  - [`useOutlet`](./router/useOutletHook.md) (experimental)
   - [`useParentMatches`](./router/useParentMatchesHook.md)
   - [`useParams`](./router/useParamsHook.md)
   - [`useRouteContext`](./router/useRouteContextHook.md)

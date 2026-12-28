@@ -6,6 +6,11 @@ import { createLinkLocation, nearestMatchContext } from './matchContext'
 import { routerContext } from './routerContext'
 import { useRouter } from './useRouter'
 
+/**
+ * A page that `useOutlet` returns.
+ *
+ * @experimental
+ */
 export interface OutletPage {
   /** Names the page: its route and path params. */
   key: string
@@ -18,6 +23,7 @@ export interface OutletPage {
  * the router has left the page, for example to keep it mounted. The page then
  * keeps its last params, search, loader data and location.
  *
+ * @experimental
  * @returns The page, or `undefined` if there is no child route.
  * @link https://tanstack.com/router/latest/docs/framework/solid/api/router/useOutletHook
  */

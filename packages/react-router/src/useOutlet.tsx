@@ -20,6 +20,7 @@ import type { AnyRouteMatch, AnyRouter } from '@tanstack/router-core'
  * mounted. The page then keeps its last params, search, loader data and
  * location. The `key` of the element names the page: its route and path params.
  *
+ * @experimental
  * @returns The element, or `null` if there is no child route.
  * @link https://tanstack.com/router/latest/docs/framework/react/api/router/useOutletHook
  */

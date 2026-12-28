@@ -57,6 +57,8 @@ function RootComponent() {
 
 ## The `useOutlet` Hook
 
+> **Experimental:** `useOutlet` is experimental and subject to change.
+
 After a navigation, `<Outlet />` renders the next page and the page before is gone. With [`useOutlet`](../api/router/useOutletHook.md), your component gets the page as a value and decides how long it stays. So you can keep pages mounted, or keep a page until its exit animation ends, for example with [Framer Motion](../how-to/integrate-framer-motion.md).
 
 Every page has a `key` that names it: its route and its path params. `/posts/1` and `/posts/2` are two pages, `/posts/1?tab=comments` is the same page as `/posts/1`.

@@ -241,6 +241,8 @@ hides.
 
 ### Pages of `useOutlet`
 
+The hook is experimental.
+
 An app can keep a page of `useOutlet` rendered after the router has left it, for
 example to animate it out. Its matches are no longer in the lists then, or have
 other params. So the page renders below a router of its own

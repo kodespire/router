@@ -67,6 +67,7 @@ export const postTransitionProps = {
 
 const rootRoute = createRootRoute({
   component: () => {
+    // `useOutlet` is experimental and subject to change.
     const outlet = useOutlet()
 
     return (
