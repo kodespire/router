@@ -246,7 +246,7 @@ export function setupScrollRestoration(router: AnyRouter, force?: boolean) {
     return
   }
 
-  scroll.r = true
+  scroll.r = router
 
   // Restore destination scroll after the new route has rendered.
   router.subscribe('onRendered', (event) => {
