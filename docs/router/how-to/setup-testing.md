@@ -333,7 +333,7 @@ The last test passes, but it also prints the error to the console.
 
 ## 7. Test Redirects
 
-The account page sends visitors without an account to the login page. It uses `redirect` from `@tanstack/react-router`:
+The account page sends visitors without an account to the login page. Import `redirect` from `@tanstack/react-router`, too, and add both routes:
 
 ```tsx title="src/router.tsx"
 const accountRoute = createRoute({
@@ -395,7 +395,7 @@ test('shows the account of the user', async () => {
 
 ## 8. Test Routes That Use TanStack Query
 
-Suppose the loader of step 6 fills the cache of [TanStack Query](../integrations/query.md), and the page reads from it. The router gets the `QueryClient` through its context:
+Suppose your app also uses [TanStack Query](../integrations/query.md) (`@tanstack/react-query`): the loader of step 6 fills its cache, and the page reads from it. The router gets the `QueryClient` through its context:
 
 ```tsx title="src/router.tsx"
 import {
@@ -596,6 +596,7 @@ Run these tests with `npx playwright test`. Playwright builds and serves the app
 
 The setup and the tests are the same for Solid, except for this:
 
+- Import from `@tanstack/solid-router` and `@tanstack/solid-query`.
 - Install `@solidjs/testing-library` in place of `@testing-library/react` and `@testing-library/dom`. `render`, `screen` and `cleanup` come from there.
 - Use the plugin `vite-plugin-solid` in `vitest.config.ts`.
 - `render` takes a function: `render(() => <RouterProvider router={router} />)`. Let `renderWithRouter` take one, too. Its parameter is `ui: () => JSX.Element`, the root route gets `component: ui`, and the test calls `renderWithRouter(() => <PostLink … />)`.
